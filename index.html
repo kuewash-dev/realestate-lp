@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>土地仲介サービス｜株式会社クリーダム　不動産事業部</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',Georgia,serif;color:#2D2820;background:#FAF8F4;line-height:1.75}
+.hero{background:#2D2820;color:#FAF8F4;padding:64px 24px 52px;text-align:center}
+.hero-badge{display:inline-block;background:rgba(200,90,30,.15);border:1px solid #C85A1E;border-radius:2px;font-size:11px;letter-spacing:.2em;padding:5px 18px;margin-bottom:22px;color:#C85A1E;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+.hero h1{font-size:26px;font-weight:700;line-height:1.5;margin-bottom:16px;letter-spacing:.05em}
+.hero h1 em{color:#C85A1E;font-style:normal}
+.hero p{font-size:14px;opacity:.82;margin-bottom:34px;max-width:320px;margin-left:auto;margin-right:auto;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;line-height:1.8}
+.btn-primary{display:inline-block;background:#C85A1E;color:#fff;font-weight:700;font-size:15px;padding:16px 40px;border-radius:2px;text-decoration:none;letter-spacing:.08em;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+section{padding:56px 24px}
+.section-label{font-size:10px;letter-spacing:.25em;color:#C85A1E;font-weight:700;text-transform:uppercase;margin-bottom:10px;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+h2{font-size:22px;font-weight:700;line-height:1.5;margin-bottom:26px;letter-spacing:.03em}
+.accent{color:#C85A1E}
+.divider{width:32px;height:2px;background:#C85A1E;margin:0 0 24px 0}
+.pain{background:#F2EDE5}
+.pain-list{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.pain-list li{background:#FAF8F4;border-left:3px solid #C85A1E;padding:14px 16px;font-size:14px;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;line-height:1.7}
+.service-cards{display:flex;flex-direction:column;gap:16px;margin-top:8px}
+.service-card{border:1px solid #D9D0C3;background:#fff;padding:22px 18px}
+.service-card-icon{font-size:26px;margin-bottom:10px}
+.service-card h3{font-size:15px;font-weight:700;margin-bottom:8px;color:#2D2820;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+.service-card p{font-size:13px;color:#5A4E42;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;line-height:1.75}
+.fee-box{margin-top:28px;background:#2D2820;padding:28px 20px;text-align:center;color:#FAF8F4}
+.fee-label{font-size:12px;opacity:.7;margin-bottom:8px;letter-spacing:.1em;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+.fee-main{font-size:32px;font-weight:700;color:#C85A1E;line-height:1.2}
+.fee-sub{font-size:12px;opacity:.6;margin-top:10px;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+.reasons{background:#F2EDE5}
+.reason-list{display:flex;flex-direction:column;gap:16px;margin-top:8px}
+.reason-item{background:#FAF8F4;padding:20px 18px;display:flex;gap:16px;align-items:flex-start}
+.reason-num{color:#C85A1E;font-size:28px;font-weight:700;line-height:1;flex-shrink:0;width:32px;text-align:center;margin-top:2px}
+.reason-item h3{font-size:15px;font-weight:700;margin-bottom:6px;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+.reason-item p{font-size:13px;color:#5A4E42;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;line-height:1.75}
+.flow-steps{display:flex;flex-direction:column;gap:0;margin-top:8px}
+.flow-step{display:flex;gap:16px;align-items:flex-start;padding-bottom:28px;position:relative}
+.flow-step:not(:last-child)::before{content:'';position:absolute;left:19px;top:42px;width:1px;height:calc(100% - 16px);background:#C8B89A}
+.flow-circle{background:#C85A1E;color:#fff;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;flex-shrink:0;position:relative;z-index:1;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+.flow-step h3{font-size:15px;font-weight:700;margin-bottom:4px;padding-top:8px;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+.flow-step p{font-size:13px;color:#5A4E42;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;line-height:1.75}
+.profile{background:#F2EDE5}
+.profile-card{background:#FAF8F4;border:1px solid #D9D0C3;padding:28px 20px}
+.profile-name{font-size:24px;font-weight:700;margin-bottom:4px;letter-spacing:.1em}
+.profile-name span{font-size:13px;font-weight:400;color:#7A6E64;margin-left:10px;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;letter-spacing:.05em}
+.profile-company{font-size:13px;color:#C85A1E;font-weight:700;margin-bottom:16px;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;letter-spacing:.05em}
+.profile-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tag{border:1px solid #C85A1E;color:#C85A1E;font-size:11px;font-weight:700;padding:3px 12px;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;letter-spacing:.05em}
+.profile-text{font-size:14px;color:#4A3E34;line-height:1.85;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif}
+.cta{background:#2D2820;color:#FAF8F4;text-align:center;padding:60px 24px}
+.cta h2{font-size:22px;margin-bottom:12px;letter-spacing:.05em}
+.cta p{font-size:14px;opacity:.8;margin-bottom:32px;max-width:300px;margin-left:auto;margin-right:auto;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;line-height:1.8}
+footer{background:#1A1410;color:#7A6E64;text-align:center;padding:28px 24px;font-size:11px;font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans',sans-serif;line-height:2}
+.mt8{margin-top:8px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-badge">住宅営業担当者様へ</div>
+  <h1>お客様の土地、<br><em>手数料を抑えて</em><br>スムーズに決めましょう</h1>
+  <p>宅建士が土地の仲介をサポート。<br>ご紹介いただいた案件は<br>仲介手数料を優遇いたします。</p>
+  <a href="#contact" class="btn-primary">お問い合わせはこちら</a>
+</section>
+
+<section class="pain">
+  <p class="section-label">Pain Point</p>
+  <h2>こんなお悩み、<br><span class="accent">ありませんか？</span></h2>
+  <div class="divider"></div>
+  <ul class="pain-list">
+    <li>お客様が気に入った土地はあるのに、仲介手数料がネックになっている</li>
+    <li>土地と建物の合計費用が予算をオーバーしてしまいそう</li>
+    <li>信頼できる土地の相談窓口を探している</li>
+    <li>お客様に寄り添った丁寧な対応ができる人に任せたい</li>
+  </ul>
+</section>
+
+<section>
+  <p class="section-label">Service</p>
+  <h2>できること</h2>
+  <div class="divider"></div>
+  <div class="service-cards">
+    <div class="service-card">
+      <div class="service-card-icon">🏡</div>
+      <h3>土地の仲介対応</h3>
+      <p>ご紹介いただいたお客様の土地案件に対して、宅建士として仲介業務を担当します。土地案件への対応から契約まで責任を持って進めます。</p>
+    </div>
+    <div class="service-card">
+      <div class="service-card-icon">🏠</div>
+      <h3>住宅建築を見据えた提案</h3>
+      <p>ハウスメーカー出身の視点で、建築条件・日当たり・間取りとの兼ね合いを考慮した土地提案が可能です。</p>
+    </div>
+    <div class="service-card">
+      <div class="service-card-icon">📋</div>
+      <h3>フォームで簡単ご依頼</h3>
+      <p>案件情報をフォームで送信するだけ。余計な手間なく、迅速に動き出せます。</p>
+    </div>
+  </div>
+  <div class="fee-box">
+    <div class="fee-label">ご紹介案件の仲介手数料</div>
+    <div class="fee-main">半額～無料</div>
+    <div class="fee-sub">※条件により異なります。詳細はお問い合わせください。</div>
+  </div>
+</section>
+
+<section class="reasons">
+  <p class="section-label">Strength</p>
+  <h2>選ばれる<span class="accent">3つの理由</span></h2>
+  <div class="divider"></div>
+  <div class="reason-list">
+    <div class="reason-item">
+      <div class="reason-num">01</div>
+      <div>
+        <h3>ハウスメーカー出身の視点</h3>
+        <p>住宅営業の流れを熟知しているため、建築条件や住宅目線で土地を判断できます。営業さんとの連携もスムーズです。</p>
+      </div>
+    </div>
+    <div class="reason-item">
+      <div class="reason-num">02</div>
+      <div>
+        <h3>仲介手数料の大幅優遇</h3>
+        <p>ご紹介いただいた案件に限り、仲介手数料を半額～無料でご対応。お客様の総予算を圧迫しません。</p>
+      </div>
+    </div>
+    <div class="reason-item">
+      <div class="reason-num">03</div>
+      <div>
+        <h3>スピード感のある対応</h3>
+        <p>フォーム送信後、迅速に折り返しご連絡します。土地は鮮度が命。素早い動きでチャンスを逃しません。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <p class="section-label">Flow</p>
+  <h2>ご利用の流れ</h2>
+  <div class="divider"></div>
+  <div class="flow-steps">
+    <div class="flow-step">
+      <div class="flow-circle">1</div>
+      <div>
+        <h3>フォームで案件情報を送信</h3>
+        <p>お客様の希望エリア・予算・土地に関する情報をフォームに入力して送信してください。</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-circle">2</div>
+      <div>
+        <h3>担当者より直接ご連絡</h3>
+        <p>内容を確認後、担当者より直接ご連絡いたします。詳細のすり合わせを行います。</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-circle">3</div>
+      <div>
+        <h3>物件対応・契約サポート</h3>
+        <p>案件に合わせて土地の仲介業務を進めます。契約まで責任を持ってサポートします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="profile">
+  <p class="section-label">Profile</p>
+  <h2>担当者紹介</h2>
+  <div class="divider"></div>
+  <div class="profile-card">
+    <div class="profile-name">太田代　峻<span>Shun Otashiro</span></div>
+    <div class="profile-company">株式会社クリーダム　不動産事業部</div>
+    <div class="profile-tags">
+      <span class="tag">宅地建物取引士</span>
+      <span class="tag">ハウスメーカー出身</span>
+      <span class="tag">住宅営業経験者</span>
+    </div>
+    <p class="profile-text">
+      ハウスメーカーにて住宅営業を経験後、不動産業界へ。<br>
+      住宅と土地の両方を熟知しているからこそ、お客様にとって本当に良い土地選びのサポートができると考えています。<br><br>
+      住宅営業さんとお客様双方にとって、スムーズで納得感のある取引を目指しています。
+    </p>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>まずはお気軽に<br>ご連絡ください</h2>
+  <p>案件情報をフォームにご入力いただくだけで、すぐに動き出せます。</p>
+  <a href="https://forms.gle/ERPzVesab6cKk86e6" class="btn-primary">お問い合わせフォームへ</a>
+</section>
+
+<footer>
+  <p>株式会社クリーダム　不動産事業部</p>
+  <p>宅地建物取引業　東京都知事(1) 第112775号</p>
+  <p class="mt8">〒190-0011　東京都立川市高松町2-38-6</p>
+  <p>担当：太田代　峻　/ E-mail: otashiro@creedom.co.jp</p>
+</footer>
+
+</body>
+</html>
